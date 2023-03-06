@@ -1,2 +1,5 @@
 General  
-[[Home]]
+- [[Home]]
+
+Learn
+- [[Entities]]
