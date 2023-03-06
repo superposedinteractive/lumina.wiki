@@ -1,3 +1,4 @@
-Welcome to the lumina wiki!
+# Welcome to the Lumina wiki!
+Whenever you're developing a simple mod for a game that uses Lumina, or making a full blown AAA game using Lumina. This is the right place for you!
 
-# We're still getting some stuff out of the way, sorry!
+Check out the sidebar to learn more.
