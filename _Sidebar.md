@@ -3,4 +3,4 @@ General
 
 Learn
 - [[Entities]]
-- - [[Entities/weapon_pickup]]
+- - [[weapon_pickup|Entities/weapon_pickup]]
