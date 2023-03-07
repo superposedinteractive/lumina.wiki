@@ -3,3 +3,5 @@ Is a **logic** entity that spawns a pickup entity of the provided weapon. Once p
 ### Inputs
 1. weapon `string` - internal name of the weapon to spawn. (default: `weapon_pipe`)
 2. ammo `int` - ammo count to give on pickup. (default: `0`)
+### Outputs
+None.
