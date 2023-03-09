@@ -2,7 +2,7 @@
 Is a **logic** entity spawns any valid entity from the `/prefabs/ent/` directory when triggered.
 
 ### Inputs
-1. ent_name `string` - name of the weapon in the `/prefabs/ent/` directory to spawn.
+1. ent_name `string` - name of the entity in the `/prefabs/ent/` directory to spawn.
 
 ### Outputs
 None.
