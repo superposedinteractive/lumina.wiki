@@ -1,1 +1,11 @@
-![ent_flagger](https://user-images.githubusercontent.com/49401941/223999928-b6aff10b-866f-4a7b-9e2e-3a613755f406.png)  
+![ent_player](https://user-images.githubusercontent.com/49401941/224015764-d874a014-c965-45ba-a696-e6759151dd3c.png)  
+Is a **logic** entity which plays supported Godot nodes with the corresponding name if necessary.
+
+### Supported nodes
+1. AnimationPlayer*
+2. AudioStreamPlayer
+3. AudioStreamPlayer3D
+
+### Inputs
+1. Targets `Array` - List of supported node targets.
+2. Optional Name `Array` - List of the optional names.
