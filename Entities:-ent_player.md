@@ -6,6 +6,8 @@ Is a **logic** entity which plays supported Godot nodes with the corresponding n
 2. AudioStreamPlayer
 3. AudioStreamPlayer3D
 
+_* Needs the optional name_
+
 ### Inputs
 1. Targets `Array` - List of supported node targets.
 2. Optional Name `Array` - List of the optional names.
